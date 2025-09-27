@@ -1,0 +1,22 @@
+body{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	overflow: hidden;
+	background: #333;
+}
+.bounce-animation{
+	animation: anim 0.5s ease infinite alternate;
+	font-size: 42px;
+	color: white;
+	text-shadow: 20px 20px 20px white;
+}
+@keyframes anim{
+	0%{
+		transform: translateY(0px);
+	}
+	100%{
+		transform: translateY(20px);
+	}
+}
